@@ -1,0 +1,186 @@
+{
+  "agent_name": "After-Action Report Agent",
+  "agent_id": "699f1463d5b1b4a24102590f",
+  "description": "Analyzes the complete simulation transcript \u2014 all injects, participant responses, and phase scores \u2014 to produce a comprehensive scored after-action report with performance radar chart data, timeline analysis, strengths, critical gaps, and prioritized recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "performance_scores": {
+      "timeliness": {
+        "score": "number",
+        "grade": "string"
+      },
+      "transparency": {
+        "score": "number",
+        "grade": "string"
+      },
+      "stakeholder_prioritization": {
+        "score": "number",
+        "grade": "string"
+      },
+      "messaging_consistency": {
+        "score": "number",
+        "grade": "string"
+      },
+      "action_decisiveness": {
+        "score": "number",
+        "grade": "string"
+      },
+      "empathy_tone": {
+        "score": "number",
+        "grade": "string"
+      }
+    },
+    "radar_chart_data": [
+      {
+        "dimension": "string",
+        "score": "number",
+        "max": "number"
+      }
+    ],
+    "timeline_analysis": [
+      {
+        "phase_number": "number",
+        "phase_title": "string",
+        "overall_score": "number",
+        "key_decisions": [
+          "string"
+        ],
+        "consequences": [
+          "string"
+        ],
+        "turning_points": [
+          "string"
+        ]
+      }
+    ],
+    "strengths": [
+      {
+        "title": "string",
+        "description": "string",
+        "example": "string"
+      }
+    ],
+    "critical_gaps": [
+      {
+        "title": "string",
+        "description": "string",
+        "impact": "string",
+        "example": "string"
+      }
+    ],
+    "escalation_analysis": {
+      "narrative": "string",
+      "severity_trajectory": [
+        "string"
+      ],
+      "containment_assessment": "string"
+    },
+    "recommendations": [
+      {
+        "priority": "number",
+        "title": "string",
+        "description": "string",
+        "implementation_steps": [
+          "string"
+        ],
+        "expected_impact": "string"
+      }
+    ],
+    "overall_grade": {
+      "grade": "string",
+      "justification": "string"
+    }
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "performance_scores": {
+      "timeliness": {
+        "score": 0,
+        "grade": "sample string"
+      },
+      "transparency": {
+        "score": 0,
+        "grade": "sample string"
+      },
+      "stakeholder_prioritization": {
+        "score": 0,
+        "grade": "sample string"
+      },
+      "messaging_consistency": {
+        "score": 0,
+        "grade": "sample string"
+      },
+      "action_decisiveness": {
+        "score": 0,
+        "grade": "sample string"
+      },
+      "empathy_tone": {
+        "score": 0,
+        "grade": "sample string"
+      }
+    },
+    "radar_chart_data": [
+      {
+        "dimension": "sample string",
+        "score": 0,
+        "max": 0
+      }
+    ],
+    "timeline_analysis": [
+      {
+        "phase_number": 0,
+        "phase_title": "sample string",
+        "overall_score": 0,
+        "key_decisions": [
+          "sample string"
+        ],
+        "consequences": [
+          "sample string"
+        ],
+        "turning_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "strengths": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "example": "sample string"
+      }
+    ],
+    "critical_gaps": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "impact": "sample string",
+        "example": "sample string"
+      }
+    ],
+    "escalation_analysis": {
+      "narrative": "sample string",
+      "severity_trajectory": [
+        "sample string"
+      ],
+      "containment_assessment": "sample string"
+    },
+    "recommendations": [
+      {
+        "priority": 0,
+        "title": "sample string",
+        "description": "sample string",
+        "implementation_steps": [
+          "sample string"
+        ],
+        "expected_impact": "sample string"
+      }
+    ],
+    "overall_grade": {
+      "grade": "sample string",
+      "justification": "sample string"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "crisis_simulation_manager": {
+      "agent_id": "699f1463d2bd3731db26bd43",
+      "type": "manager"
+    },
+    "media_pressure_agent": {
+      "agent_id": "699f1402cd254d6e33e91ca4",
+      "type": "sub-agent"
+    },
+    "stakeholder_pressure_agent": {
+      "agent_id": "699f14024e9a6132486b7410",
+      "type": "sub-agent"
+    },
+    "social_media_storm_agent": {
+      "agent_id": "699f1403cd254d6e33e91ca6",
+      "type": "sub-agent"
+    },
+    "crisis_response_evaluator": {
+      "agent_id": "699f141be6339d263be05695",
+      "type": "sub-agent"
+    },
+    "after_action_report_agent": {
+      "agent_id": "699f1463d5b1b4a24102590f",
+      "type": "independent"
+    }
+  }
+}

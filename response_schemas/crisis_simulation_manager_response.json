@@ -1,0 +1,234 @@
+{
+  "agent_name": "Crisis Simulation Manager",
+  "agent_id": "699f1463d2bd3731db26bd43",
+  "description": "Orchestrates the multi-phase crisis simulation lifecycle. Routes scenario context and participant responses to sub-agents, aggregates injects and scores, determines escalation path based on response quality, and manages phase transitions (3-5 phases).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "phase_number": "number",
+    "phase_title": "string",
+    "severity_level": "string",
+    "media_pressure": {
+      "journalist_inquiries": [
+        {
+          "journalist_name": "string",
+          "outlet": "string",
+          "question": "string",
+          "deadline": "string"
+        }
+      ],
+      "breaking_news": [
+        {
+          "outlet": "string",
+          "headline": "string",
+          "timestamp": "string",
+          "summary": "string"
+        }
+      ],
+      "press_conference_questions": [
+        {
+          "journalist_name": "string",
+          "question": "string"
+        }
+      ],
+      "media_narrative": "string",
+      "severity_level": "string"
+    },
+    "stakeholder_pressure": {
+      "board_communications": [
+        {
+          "sender_name": "string",
+          "sender_title": "string",
+          "message": "string",
+          "urgency": "string"
+        }
+      ],
+      "partner_concerns": [
+        {
+          "organization": "string",
+          "contact_name": "string",
+          "message": "string",
+          "business_impact": "string"
+        }
+      ],
+      "employee_communications": [
+        {
+          "source": "string",
+          "message": "string",
+          "sentiment": "string"
+        }
+      ],
+      "regulatory_notices": [
+        {
+          "agency": "string",
+          "subject": "string",
+          "message": "string",
+          "deadline": "string",
+          "compliance_required": "string"
+        }
+      ],
+      "stakeholder_summary": "string",
+      "pressure_level": "string"
+    },
+    "social_media": {
+      "viral_posts": [
+        {
+          "platform": "string",
+          "username": "string",
+          "content": "string",
+          "likes": "number",
+          "shares": "number",
+          "comments": "number",
+          "persona_type": "string"
+        }
+      ],
+      "hashtag_campaigns": [
+        {
+          "hashtag": "string",
+          "status": "string",
+          "trajectory": "string",
+          "example_usage": "string"
+        }
+      ],
+      "influencer_reactions": [
+        {
+          "name": "string",
+          "platform": "string",
+          "followers": "string",
+          "post_content": "string",
+          "stance": "string"
+        }
+      ],
+      "sentiment_analysis": {
+        "positive_pct": "number",
+        "neutral_pct": "number",
+        "negative_pct": "number",
+        "hostile_pct": "number",
+        "narrative": "string"
+      },
+      "trending_context": [
+        "string"
+      ],
+      "virality_level": "string"
+    },
+    "evaluation": "string",
+    "phase_narrative": "string",
+    "escalation_status": "string",
+    "is_final_phase": "boolean",
+    "next_phase_preview": "string"
+  },
+  "example_response": {
+    "phase_number": 0,
+    "phase_title": "sample string",
+    "severity_level": "sample string",
+    "media_pressure": {
+      "journalist_inquiries": [
+        {
+          "journalist_name": "sample string",
+          "outlet": "sample string",
+          "question": "sample string",
+          "deadline": "sample string"
+        }
+      ],
+      "breaking_news": [
+        {
+          "outlet": "sample string",
+          "headline": "sample string",
+          "timestamp": "sample string",
+          "summary": "sample string"
+        }
+      ],
+      "press_conference_questions": [
+        {
+          "journalist_name": "sample string",
+          "question": "sample string"
+        }
+      ],
+      "media_narrative": "sample string",
+      "severity_level": "sample string"
+    },
+    "stakeholder_pressure": {
+      "board_communications": [
+        {
+          "sender_name": "sample string",
+          "sender_title": "sample string",
+          "message": "sample string",
+          "urgency": "sample string"
+        }
+      ],
+      "partner_concerns": [
+        {
+          "organization": "sample string",
+          "contact_name": "sample string",
+          "message": "sample string",
+          "business_impact": "sample string"
+        }
+      ],
+      "employee_communications": [
+        {
+          "source": "sample string",
+          "message": "sample string",
+          "sentiment": "sample string"
+        }
+      ],
+      "regulatory_notices": [
+        {
+          "agency": "sample string",
+          "subject": "sample string",
+          "message": "sample string",
+          "deadline": "sample string",
+          "compliance_required": "sample string"
+        }
+      ],
+      "stakeholder_summary": "sample string",
+      "pressure_level": "sample string"
+    },
+    "social_media": {
+      "viral_posts": [
+        {
+          "platform": "sample string",
+          "username": "sample string",
+          "content": "sample string",
+          "likes": 0,
+          "shares": 0,
+          "comments": 0,
+          "persona_type": "sample string"
+        }
+      ],
+      "hashtag_campaigns": [
+        {
+          "hashtag": "sample string",
+          "status": "sample string",
+          "trajectory": "sample string",
+          "example_usage": "sample string"
+        }
+      ],
+      "influencer_reactions": [
+        {
+          "name": "sample string",
+          "platform": "sample string",
+          "followers": "sample string",
+          "post_content": "sample string",
+          "stance": "sample string"
+        }
+      ],
+      "sentiment_analysis": {
+        "positive_pct": 0,
+        "neutral_pct": 0,
+        "negative_pct": 0,
+        "hostile_pct": 0,
+        "narrative": "sample string"
+      },
+      "trending_context": [
+        "sample string"
+      ],
+      "virality_level": "sample string"
+    },
+    "evaluation": "sample",
+    "phase_narrative": "sample string",
+    "escalation_status": "sample string",
+    "is_final_phase": false,
+    "next_phase_preview": "sample string"
+  }
+}

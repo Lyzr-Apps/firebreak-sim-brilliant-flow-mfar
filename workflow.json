@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Scenario Configuration", "nodeCategory": "input"},
+    {"id": "crisis_manager", "type": "Agent", "label": "Crisis Simulation Manager", "nodeCategory": "agent"},
+    {"id": "media_agent", "type": "Agent", "label": "Media Pressure Agent", "nodeCategory": "agent"},
+    {"id": "stakeholder_agent", "type": "Agent", "label": "Stakeholder Pressure Agent", "nodeCategory": "agent"},
+    {"id": "social_media_agent", "type": "Agent", "label": "Social Media Storm Agent", "nodeCategory": "agent"},
+    {"id": "evaluator_agent", "type": "Agent", "label": "Crisis Response Evaluator", "nodeCategory": "agent"},
+    {"id": "report_agent", "type": "Agent", "label": "After-Action Report Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Simulation Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "crisis_manager"},
+    {"source": "crisis_manager", "target": "media_agent"},
+    {"source": "crisis_manager", "target": "stakeholder_agent"},
+    {"source": "crisis_manager", "target": "social_media_agent"},
+    {"source": "crisis_manager", "target": "evaluator_agent"},
+    {"source": "crisis_manager", "target": "report_agent"},
+    {"source": "report_agent", "target": "output_node"}
+  ]
+}
